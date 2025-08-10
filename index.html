@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monkeyline – Moda Urbana</title>
+<meta name="description" content="Monkeyline: moda urbana con inspiración japonesa. Camisetas, hoodies y accesorios. Envíos en El Salvador.">
+<link rel="canonical" href="https://monkeyline.com/">
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#d4af37">
+<link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<div class="ann">🔥 Envío gratis desde $39.99 · Cambios en 7 días</div>
+<header>
+  <div class="container nav">
+    <a class="logo" href="/"><span data-setting="brand_name">Monkeyline</span></a>
+    <nav>
+      <a href="/collections.html">Colecciones</a>
+      <a href="/about.html">Nosotros</a>
+      <a href="/contact.html">Contacto</a>
+      <a href="/blog.html">Blog</a>
+    </nav>
+    <div class="nav-cta">
+      <button class="icon-btn" data-open-cart>🛒</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="inner">
+    <h1><span data-setting="hero_claim">Estilo que impone</span></h1>
+    <p><span data-setting="hero_text">Diseños exclusivos con esencia japonesa y urbana</span></p>
+    <a class="btn" href="/collections.html">Ver colección</a>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head">
+      <h2>Novedades</h2><p>Lo último de Monkeyline</p>
+    </div>
+    <div class="grid" id="home-grid"></div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head"><h2>Colecciones</h2></div>
+    <div class="grid">
+      <a class="card" href="/collections.html?c=hoodies"><img src="/img/col-hoodies.png" alt=""><div class="pad"><h3>Hoodies</h3></div></a>
+      <a class="card" href="/collections.html?c=camisetas"><img src="/img/col-camisetas.png" alt=""><div class="pad"><h3>Camisetas</h3></div></a>
+      <a class="card" href="/collections.html?c=accesorios"><img src="/img/col-accesorios.png" alt=""><div class="pad"><h3>Accesorios</h3></div></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footgrid">
+    <div><strong>Monkeyline</strong><br>Moda urbana – El Salvador<br><a href="mailto:Monkeyline503@gmail.com">Monkeyline503@gmail.com</a></div>
+    <div><a href="/shipping-returns.html">Envíos y devoluciones</a><br><a href="/privacy.html">Privacidad</a><br><a href="/terms.html">Términos</a></div>
+    <div><a href="/collections.html">Colecciones</a><br><a href="/about.html">Nosotros</a><br><a href="/contact.html">Contacto</a></div>
+  </div>
+</footer>
+
+<!-- Cart Drawer -->
+<aside class="drawer">
+  <header class="container"><strong>Tu carrito</strong> <button class="icon-btn" data-close-drawer style="float:right">✖</button></header>
+  <div class="body"></div>
+  <div class="container total"><div>Total</div><div class="v">$0.00</div></div>
+  <div class="container" style="padding:14px"><a class="button" href="/cart.html">Ir al carrito</a></div>
+</aside>
+
+<script src="/js/app.js"></script>
+<script>
+loadProducts().then(ps=>{
+  const grid = document.querySelector('#home-grid');
+  grid.innerHTML = '';
+  ps.slice(0,4).forEach(p=>{
+    const card = document.createElement('article'); card.className='card';
+    card.innerHTML = `<img src="${p.images[0]}" alt="${p.title}"><div class="pad"><div class="badge">${p.badge||'Monkeyline'}</div><h3>${p.title}</h3><div class="price">${money(p.price)}</div><div class="actions"><a class='button' href='/product.html?id=${p.id}'>Ver</a><button class='button secondary' onclick="addToCart('${p.id}',1,null)">Agregar</button></div></div>`;
+    grid.appendChild(card);
+  });
+});
+</script>
+</body></html>

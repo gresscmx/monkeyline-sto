@@ -1,0 +1,99 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "img/uploads"
+public_folder: "/img/uploads"
+
+locale: 'es'
+
+collections:
+  - label: "Catálogo"
+    name: "catalogo"
+    files:
+      - label: "Productos"
+        name: "products"
+        file: "data/products.json"
+        format: "json"
+        fields:
+          - label: "Productos"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.title}} — ${{fields.price}}"
+            fields:
+              - label: "ID"
+                name: "id"
+                widget: "string"
+              - label: "Título"
+                name: "title"
+                widget: "string"
+              - label: "Precio"
+                name: "price"
+                widget: "number"
+                value_type: "float"
+              - label: "Precio Tachado"
+                name: "compare_at"
+                widget: "number"
+                value_type: "float"
+                default: 0
+              - label: "Categoría"
+                name: "category"
+                widget: "select"
+                options: ["camisetas","hoodies","accesorios"]
+              - label: "Tags"
+                name: "tags"
+                widget: "list"
+                default: []
+              - label: "Tallas"
+                name: "sizes"
+                widget: "list"
+                default: []
+              - label: "Imágenes"
+                name: "images"
+                widget: "list"
+                field:
+                  label: "Imagen"
+                  name: "image"
+                  widget: "image"
+              - label: "Badge"
+                name: "badge"
+                widget: "string"
+                default: ""
+              - label: "Stock"
+                name: "stock"
+                widget: "number"
+                default: 0
+              - label: "Rating"
+                name: "rating"
+                widget: "number"
+                value_type: "float"
+                default: 4.5
+              - label: "Reseñas"
+                name: "reviews"
+                widget: "number"
+                default: 0
+      - label: "Ajustes del sitio"
+        name: "settings"
+        file: "data/site.json"
+        format: "json"
+        fields:
+          - label: "Nombre de marca"
+            name: "brand_name"
+            widget: "string"
+            default: "Monkeyline"
+          - label: "Correo de contacto"
+            name: "email"
+            widget: "string"
+            default: "Monkeyline503@gmail.com"
+          - label: "Lema/Hero"
+            name: "hero_claim"
+            widget: "string"
+            default: "Estilo que impone"
+          - label: "Texto Hero"
+            name: "hero_text"
+            widget: "string"
+            default: "Diseños exclusivos con esencia japonesa y urbana"
+          - label: "Umbral de envío gratis (USD)"
+            name: "free_shipping_threshold"
+            widget: "number"
+            default: 39.99

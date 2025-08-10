@@ -1,0 +1,143 @@
+[
+  {
+    "id": "p1",
+    "title": "Camiseta Kanji",
+    "price": 19.99,
+    "compare_at": 24.99,
+    "category": "camisetas",
+    "tags": [
+      "algodón",
+      "negro",
+      "kanji"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "/img/p1.png"
+    ],
+    "badge": "Más vendido",
+    "stock": 15,
+    "rating": 4.7,
+    "reviews": 132
+  },
+  {
+    "id": "p2",
+    "title": "Hoodie Oni",
+    "price": 34.99,
+    "compare_at": 39.99,
+    "category": "hoodies",
+    "tags": [
+      "polar",
+      "negro",
+      "oni"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "/img/p2.png"
+    ],
+    "badge": "Nuevo",
+    "stock": 8,
+    "rating": 4.8,
+    "reviews": 76
+  },
+  {
+    "id": "p3",
+    "title": "Hoodie Katana",
+    "price": 32.99,
+    "compare_at": 0,
+    "category": "hoodies",
+    "tags": [
+      "algodón",
+      "gris",
+      "katana"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "/img/p3.png"
+    ],
+    "badge": "",
+    "stock": 20,
+    "rating": 4.6,
+    "reviews": 51
+  },
+  {
+    "id": "p4",
+    "title": "Camiseta Dragón",
+    "price": 21.99,
+    "compare_at": 0,
+    "category": "camisetas",
+    "tags": [
+      "blanco",
+      "dragón"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "/img/p4.png"
+    ],
+    "badge": "",
+    "stock": 10,
+    "rating": 4.5,
+    "reviews": 33
+  },
+  {
+    "id": "p5",
+    "title": "Hoodie Tiger",
+    "price": 36.99,
+    "compare_at": 0,
+    "category": "hoodies",
+    "tags": [
+      "tigre",
+      "negro"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "/img/p5.png"
+    ],
+    "badge": "Edición limitada",
+    "stock": 6,
+    "rating": 4.9,
+    "reviews": 18
+  },
+  {
+    "id": "p6",
+    "title": "Gorra Shogun",
+    "price": 14.99,
+    "compare_at": 0,
+    "category": "accesorios",
+    "tags": [
+      "gorra",
+      "negro"
+    ],
+    "sizes": [
+      "Única"
+    ],
+    "images": [
+      "/img/p6.png"
+    ],
+    "badge": "",
+    "stock": 30,
+    "rating": 4.4,
+    "reviews": 9
+  }
+]
